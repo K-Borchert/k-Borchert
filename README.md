@@ -49,8 +49,8 @@
 
 ## ✍️ Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Fabric • CRM – Dataverse • Power BI Report](https://www.yodabi.com/fabric-crm-dataverse-power-bi-report/?utm_source=rss&utm_medium=rss&utm_campaign=fabric-crm-dataverse-power-bi-report)
 - [Fabric • Data gateway • Service User](https://www.yodabi.com/fabric-data-gateway-service-user/?utm_source=rss&utm_medium=rss&utm_campaign=fabric-data-gateway-service-user)
 - [Fabric Monitoring Notebooks](https://www.yodabi.com/fabric-monitoring-notebooks/?utm_source=rss&utm_medium=rss&utm_campaign=fabric-monitoring-notebooks)
 - [Fabric capacity switch](https://www.yodabi.com/fabric-capacity-switch/?utm_source=rss&utm_medium=rss&utm_campaign=fabric-capacity-switch)
-- [Unleashing the Power of AI in Power BI](https://www.yodabi.com/unleashing-the-power-of-ai-in-power-bi/?utm_source=rss&utm_medium=rss&utm_campaign=unleashing-the-power-of-ai-in-power-bi)
 <!-- BLOG-POST-LIST:END -->
