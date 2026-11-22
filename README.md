@@ -49,8 +49,8 @@
 
 ## ✍️ Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
-- [Fabric • CRM – Dataverse • Power BI Report](https://www.yodabi.com/fabric-crm-dataverse-power-bi-report/?utm_source=rss&utm_medium=rss&utm_campaign=fabric-crm-dataverse-power-bi-report)
-- [Fabric • Data gateway • Service User](https://www.yodabi.com/fabric-data-gateway-service-user/?utm_source=rss&utm_medium=rss&utm_campaign=fabric-data-gateway-service-user)
-- [Fabric Monitoring Notebooks](https://www.yodabi.com/fabric-monitoring-notebooks/?utm_source=rss&utm_medium=rss&utm_campaign=fabric-monitoring-notebooks)
-- [Fabric capacity switch](https://www.yodabi.com/fabric-capacity-switch/?utm_source=rss&utm_medium=rss&utm_campaign=fabric-capacity-switch)
+- [[Part 10] From demo to customer project [Fabric App]](https://www.yodabi.com/part-10-from-demo-to-customer-project-fabric-app/?utm_source=rss&utm_medium=rss&utm_campaign=part-10-from-demo-to-customer-project-fabric-app)
+- [[Part 9] What It Really Costs, and When to Stop [Fabric App]](https://www.yodabi.com/part-9-what-it-really-costs-and-when-to-stop-fabric-app/?utm_source=rss&utm_medium=rss&utm_campaign=part-9-what-it-really-costs-and-when-to-stop-fabric-app)
+- [[Part 8] Making it speak IBCS [Fabric App]](https://www.yodabi.com/part-8-making-it-speak-ibcs-fabric-app/?utm_source=rss&utm_medium=rss&utm_campaign=part-8-making-it-speak-ibcs-fabric-app)
+- [[Part 7] Hands on the chart – your first edits without AI [Fabric App]](https://www.yodabi.com/part-7-hands-on-the-chart-your-first-edits-without-ai-fabric-app/?utm_source=rss&utm_medium=rss&utm_campaign=part-7-hands-on-the-chart-your-first-edits-without-ai-fabric-app)
 <!-- BLOG-POST-LIST:END -->
