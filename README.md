@@ -49,8 +49,8 @@
 
 ## ✍️ Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Management summary for Power BI Report App](https://www.yodabi.com/management-summary-for-power-bi-report-app/?utm_source=rss&utm_medium=rss&utm_campaign=management-summary-for-power-bi-report-app)
 - [[Part 10] From demo to customer project [Fabric App]](https://www.yodabi.com/part-10-from-demo-to-customer-project-fabric-app/?utm_source=rss&utm_medium=rss&utm_campaign=part-10-from-demo-to-customer-project-fabric-app)
 - [[Part 9] What It Really Costs, and When to Stop [Fabric App]](https://www.yodabi.com/part-9-what-it-really-costs-and-when-to-stop-fabric-app/?utm_source=rss&utm_medium=rss&utm_campaign=part-9-what-it-really-costs-and-when-to-stop-fabric-app)
 - [[Part 8] Making it speak IBCS [Fabric App]](https://www.yodabi.com/part-8-making-it-speak-ibcs-fabric-app/?utm_source=rss&utm_medium=rss&utm_campaign=part-8-making-it-speak-ibcs-fabric-app)
-- [[Part 7] Hands on the chart – your first edits without AI [Fabric App]](https://www.yodabi.com/part-7-hands-on-the-chart-your-first-edits-without-ai-fabric-app/?utm_source=rss&utm_medium=rss&utm_campaign=part-7-hands-on-the-chart-your-first-edits-without-ai-fabric-app)
 <!-- BLOG-POST-LIST:END -->
